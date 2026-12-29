@@ -1,0 +1,249 @@
+96	plural unite dojoint
+93	who intend dojoint
+87	who modal dojoint
+87	who askverb people
+82	askverb family
+83	askverb who
+76	askverb relative
+84	with who talk
+81	with people talk
+91	kind hearer review
+96	kind benefit review
+94	benefit review
+88	talk small
+95	who review
+89	feedback end
+96	gratitude thankswho
+88	really apology
+89	degree feeling
+94	who degree feeling
+90	degree quality
+92	who opinion opgood
+94	who opinion
+91	why negative
+82	who why negative
+95	unknown askitem
+81	link who forward
+91	query abstract
+88	owner abstract
+81	owner family
+84	owner people
+78	group unite dojoint
+94	dojoint proposal
+85	who dojoint question
+99	day period
+95	day early earlyhour
+96	early earlyhour
+93	hour bound
+95	hour clockaction
+93	hour bound clockaction
+97	timing clockaction
+95	who timing clockaction
+90	day clockquery clockaction
+90	day period clockaction
+93	who day available
+93	future available probe
+89	who when routine
+93	day routine
+89	period routine
+91	when routine
+96	after later
+88	future later
+88	who after later
+87	delay length
+95	soon routine
+89	soon dojoint
+89	who nowdoing routine
+97	who done
+91	past done
+91	who past done
+86	who go place
+91	go place
+91	go region
+89	future go region
+85	future go place
+83	wish place
+80	wish region
+83	who loc region
+91	who loc place
+95	who loc here
+89	loc here
+89	loc place
+85	place position
+93	move vehicle
+93	travel direction
+88	who travel direction
+82	travel simplego place
+84	place meet
+83	hour meet
+92	drive who
+86	drive family
+84	take who movegoal
+84	take family movegoal
+86	book ticket
+81	soon book ticket
+81	day weather
+86	day sky
+85	day sky forecast
+78	calendar sky
+74	habit routine
+79	calendar go region
+87	business work
+86	soon business work
+81	who business work
+93	change file
+90	benefit change file
+85	urgent change file
+86	write text
+80	who write text
+88	about topic
+93	analyze topic
+89	benefit analyze topic
+85	who analyze topic
+82	unite analyze topic
+84	analyze project detail
+84	project detail
+81	adjust agenda
+89	who action
+91	when action
+92	day action
+89	day period action
+84	calendar action
+85	period action
+84	future action
+85	progress action
+89	who nowdoing action
+87	who future action
+84	hour action
+82	hour bound action
+89	who timing finish
+90	timing finish
+92	urgent finish
+87	who urgent finish
+90	day finish
+86	hour bound finish
+92	send recipient
+95	file send recipient
+89	urgent send recipient
+94	post channel
+83	contact review
+96	contact say
+91	when contact say
+89	me othercontact say
+88	recall contact say
+92	urgent reach recipient
+93	when reach recipient
+89	me reach others
+80	reach people
+89	when call
+83	recall call
+88	with recipient call
+90	owner inbox
+80	file post channel
+89	switch devices
+82	soon switch devices
+91	input online
+85	owner online
+86	owner devices
+83	owner file
+95	eat food
+96	sip drink
+96	dine meal
+91	who dine meal
+86	who eat food
+89	who sip drink
+90	period eat food
+85	period sip drink
+84	soon dine meal
+84	unite dine meal
+85	day dine meal
+92	mealwhen around
+87	mealwhen around call
+85	mealwhen around see
+83	mealwhen around review
+84	mealwhen around contact say
+84	degree foodtaste
+91	shop homeitem
+82	who shop homeitem
+88	sample price
+94	choice sample
+85	sample degree quality
+82	sample send recipient
+84	sample opgood
+79	foodname foodtaste
+89	timing shopaction
+86	who shopaction
+80	urgent shopaction
+82	when shopaction
+84	pay charge
+81	urgent pay charge
+86	pay cash
+87	bring portable
+85	soon bring portable
+85	owner portable
+80	owner house
+83	loc house
+79	house position
+91	who nowdoing chore
+83	day chore
+84	period chore
+87	soon chore
+85	benefit housework
+86	who intend chore
+93	wish fun
+91	unite fun
+87	future unite fun
+85	plural unite fun
+89	who intend fun
+85	recall care
+88	who health
+88	family health
+86	who offer dojoint
+91	offer unite fun
+89	offer eat food
+88	offer sip drink
+84	offer simplego place
+87	offer care
+92	noon noonhour
+92	day noon noonhour
+94	night nighthour
+83	early earlyhour clockaction
+84	noon noonhour clockaction
+84	night nighthour clockaction
+94	you tome say
+89	you reach notyou
+96	sayto explain
+89	recall tell explain
+89	when sayto explain
+85	sayto talk small
+96	bite snack
+94	pref bitefood food
+95	pref siptaste drink
+89	who pref bite snack
+90	fix matter
+87	matter status
+90	first fix matter
+88	first review
+89	future see
+91	when see
+91	day tonight nighthour
+92	plural timing see
+89	day see
+90	day period see
+92	day hour see
+89	hour see
+85	family routine
+84	family done
+87	group action
+83	kind hearer fix matter
+87	you offer fun
+85	who offer action
+83	order drink
+82	plural unite action
+87	order food
+91	who pref bitefood food
+88	who pref siptaste drink
+92	day period clockquery clockaction
+88	day tonight nighthour see
+84	who future see
+82	who day clockquery clockaction

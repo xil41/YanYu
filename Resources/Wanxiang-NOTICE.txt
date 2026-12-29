@@ -1,0 +1,28 @@
+砚语使用了 amzxyz 与万象拼音项目贡献者维护的简体词库和万象拼音语法模型。
+Rime Wanxiang Data by amzxyz and contributors
+https://github.com/amzxyz/rime-wanxiang-data
+
+简体词库 / Simplified Chinese dictionary
+https://github.com/amzxyz/rime-wanxiang-data/releases/tag/dict-nightly
+万象拼音语法模型 / Wanxiang LTS grammar model (amzxyz)
+https://github.com/amzxyz/rime-wanxiang-data/releases/tag/LTS
+
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+https://github.com/amzxyz/rime-wanxiang-data/blob/wanxiang/LICENSE-SCOPE.md
+https://github.com/amzxyz/rime-wanxiang-data/issues/61
+https://github.com/amzxyz/rime-wanxiang/discussions/1318
+
+YanYu contributors normalized readings, filtered dictionary entries and
+short contexts, combined lexical priors, quantized scores and rebuilt the
+indexes. Lattice.yyp, Spelling.yyp, Pairing.yyp and Backoff.yyp (including
+their packed versions), c.bin and j256.bin are adapted data under CC BY 4.0.
+Jieba contributions retain their MIT notice (Sun Junyi, Jieba-LICENSE.txt).
+The code is separately licensed under MIT. No upstream endorsement is implied.
+
+The rare.bin table includes entries from the December 28, 2026 dict-nightly
+release (zi and jichu). YanYu contributors normalized readings, selected
+terms using the WowType word model, quantized the scores and packed the
+results. This combined table is separately licensed under CC BY-SA 4.0.
+https://creativecommons.org/licenses/by-sa/4.0/
+See WowType-NOTICE.txt and the source repository's Tools/RareWords.md.

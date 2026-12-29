@@ -1,0 +1,34 @@
+YanYu word pairs and supplemental terms (links.bin and terms.bin)
+
+Adapted from the WowType word-level model by Gloridust and WowType contributors.
+https://github.com/Gloridust/WowType
+https://github.com/Gloridust/WowType/releases/tag/lm-2026.11.09
+https://github.com/Gloridust/WowType/blob/de0aa92619f48c1554c863f4f54fbba7308b5b28/README.md?plain=1#L663
+The original words.lm was trained on LCCC and Chinese Wikipedia, according
+to the upstream author. Its SHA-256 is
+42cb7c4a7cededa29b1a9ff105530085529fefff96535cc051341ebd51605dbe.
+
+The YanYu contributors selected directed word pairs that occur in the local
+vocabulary, discounted and quantized their relative scores, pruned weak
+connections and packed the result into a bounded lookup table. This table
+is adapted data licensed under Creative Commons Attribution-ShareAlike 4.0
+International (CC BY-SA 4.0), separate from the MIT-licensed YanYu source.
+https://creativecommons.org/licenses/by-sa/4.0/
+No endorsement by the upstream authors is implied.
+
+The existing YanYu vocabulary used during selection includes Rime Wanxiang
+Data by amzxyz and contributors (CC BY 4.0) and Jieba by Sun Junyi (MIT).
+See also Wanxiang-NOTICE.txt and Jieba-LICENSE.txt.
+
+
+The supplementary terms.bin is also adapted from the same WowType words.lm
+under CC BY-SA 4.0. YanYu contributors selected short Chinese words, matched
+them to local syllable IDs, corrected select polyphonic pronunciations,
+ranked and pruned each group, and packed a bounded lookup index. Both
+derived tables and the corresponding source credits must stay together.
+
+jp.bin and rare.bin (YanYu 0.5.19) are also separate CC BY-SA 4.0 data.
+The former encodes quantized incoming and outgoing neighbor counts of short
+terms from this same WowType word model. The latter uses this model for
+term selection alongside Wanxiang dictionary data. Each spelling is checked
+against the encoded syllables. See Tools/RareWords.md and NOTICE.md.
