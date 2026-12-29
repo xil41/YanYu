@@ -11,6 +11,12 @@
 
 ## 语义成稿示例
 
+<p align="center">
+  <a href="https://cdn.jsdelivr.net/gh/xil41/YanYu@b8b9858dfe4c97b46354589909e3f497c1fa57a2/Docs/Media/YanYu-Ink.mp4"><img src="./Docs/Media/YanYu-Ink.webp" width="896" alt="砚语语义成稿动态预览，点击播放完整有声宣传片"></a>
+  <br>
+  <a href="https://cdn.jsdelivr.net/gh/xil41/YanYu@b8b9858dfe4c97b46354589909e3f497c1fa57a2/Docs/Media/YanYu-Ink.mp4">▶ 播放完整有声版（34.5 秒）</a> · 上方为 10 秒静音预览
+</p>
+
 > **口述**　帮我写个群通知，周四下午三点看 demo，啊不对，改到周五。提醒大家会前把链接发群里。
 >
 > **整理稿**　大家好，周五下午三点我们一起看 demo。请大家在会前把演示链接发到群里，谢谢！
